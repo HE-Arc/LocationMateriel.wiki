@@ -6,4 +6,6 @@ Imaginons qu’on souhaite faire une soirée karaoké et que nous avons besoin d
 
 On pourrait également penser à des personnes qui ont besoin, pendant un déménagement, d’outil de démontage et de montage (perceuse, visseuse, etc.) et qui ne souhaite pas acheter tout le matériel. L’idée serait de s’inscrire sur le site et de louer le matériel désiré durant une période établi avec le prêteur.
 
+## [Objectifs](Objectifs)
+
 
