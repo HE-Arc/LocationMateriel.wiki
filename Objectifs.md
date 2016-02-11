@@ -11,3 +11,9 @@
 
 3. Recherche avancée
  * Critères de recherche
+
+> Triez vos objectifs par ordre d'importance.
+> 
+> Prenez soin de mettre de côté la création de compte ainsi que la recherche qui sont soit sans intérêt ou trop compliqué. N'oubliez pas que vous pouvez obtenir en deux coups de cuillers à pot une interface d'administration et que votre démonstration ne comportera certainement pas des (dizaines de centaines de) milliers d'articles.
+>
+> _Yoan_
