@@ -1,4 +1,6 @@
-1. Afficher les articles sur la page d'accueil.
+| Titre | Importance | Complétion |
+| Afficher les articles sur la page d'accueil. | 10/10 | 100% |
+
 1. Visualisation des articles avec les informations
 1. Affichage des questions
 1. Possibilité de poser des questions
@@ -6,15 +8,10 @@
 1. Envoi d'un e-mail lors de la demande de location
 1. Confirmation de l'utilisateur pour le prêt de l'article
 1. Enregistrement dans une table les locations de produit confirmé
+1. Recherche d’articles
+1. Ajout / Modification / Suppression d’articles à prêter
+1. Réponse au question
 
-
-1. Création de compte « prêteur » et poster les articles à prêter.
- * Ajout / Modification / Suppression d’articles à prêter
- * Modification du profil (optionnel)
-
-2. Lister les articles sur la page d’accueil
- * Catégorie (optionnel)
- * Recherche d’articles
- * Commentaire d’articles
- * Notation du prêteur (optionnel)
- * Contact avec le prêteur
+1. Modification du profil (optionnel)
+1. Création et tri par catégorie (optionnel)
+1. Notation du prêteur (optionnel)
