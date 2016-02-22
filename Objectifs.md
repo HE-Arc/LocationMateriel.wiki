@@ -1,5 +1,6 @@
-| Titre | Importance | Complétion |
-| Afficher les articles sur la page d'accueil. | 10/10 | 100% |
+Titre | Importance | Complétion
+Afficher les articles sur la page d'accueil. | 10/10 | 100%
+
 
 1. Visualisation des articles avec les informations
 1. Affichage des questions
