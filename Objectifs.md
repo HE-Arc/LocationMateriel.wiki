@@ -2,7 +2,7 @@
 | ------------- |:-------------:| -----:|
 | Afficher les articles sur la page d'accueil. | 10/10 | 100% |
 | Visualisation des articles avec les informations | 10/10 | 100% |
-| Affichage de la page pour louer les articles | 10/10 | 0% |
+| Affichage de la page pour louer les articles | 10/10 | 100% |
 | Envoi d'un e-mail lors de la demande de location | 10/10 | 0% |
 | Confirmation de l'utilisateur pour le prêt de l'article | 10/10 | 0% |
 | Ajout / Modification / Suppression d’articles à prêter | 7/10 | 0% |
