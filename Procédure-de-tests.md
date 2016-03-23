@@ -7,9 +7,9 @@ En cas de problème avec Kitematic il est possible de faire les opérations suiv
 * Supprimer la machine « default » si elle est déjà créée : docker-machine.exe rm default
 * Créer la machine docker : docker-machine.exe create --virtualbox-no-vtx-check --driver virtualbox default
 * Les opérations suivantes seront à refaire à chaque fois qu’on démarre un PowerShell :
-** docker-machine.exe env default
-** docker-machine.exe env default | Invoke-Expression
-** docker-compose.exe up
+* * docker-machine.exe env default
+* * docker-machine.exe env default | Invoke-Expression
+* * docker-compose.exe up
 * A ce moment-là tous les serveurs créés vont démarrer (mail, web, postgres, etc.)
 * Ouvrir un nouveau Powershell et faire les opérations suivantes :
 ** docker-machine.exe env default
