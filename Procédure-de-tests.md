@@ -28,3 +28,10 @@ L'application est installé avec la base de données créées et deux articles i
 
 1. Démarrer l'application
 
+Faites les opérations suivantes :
+* Connectez-vous à la machine virtuel à l'aide de la commande "docker.exe exec –it [nom_machine]_web_1 /bin/bash"
+* Utiliser le compte ruby pour éviter de faire des dégâts avec root : "su ruby"
+* Dirigez-vous dans le dossier /usr/src/app
+* Exécuter la commande : rails s --bind=0.0.0.0 (eq. : rails s -b 0.0.0.0), ceci démarrera le serveur virtuelle et vous pourrez accéder à votre machine à l'adresse : 192.168.99.100:3000
+* Enjoy :+1: 
+
