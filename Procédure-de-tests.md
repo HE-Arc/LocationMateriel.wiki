@@ -26,7 +26,7 @@ rake db:setup
 
 L'application est installé avec la base de données créées et deux articles insérés (générés à partir de db/seeds.rb)
 
-1. Démarrer l'application
+2. Démarrer l'application
 
 Faites les opérations suivantes :
 * Connectez-vous à la machine virtuel à l'aide de la commande "docker.exe exec –it [nom_machine]_web_1 /bin/bash"
@@ -35,3 +35,6 @@ Faites les opérations suivantes :
 * Exécuter la commande : rails s --bind=0.0.0.0 (eq. : rails s -b 0.0.0.0), ceci démarrera le serveur virtuelle et vous pourrez accéder à votre machine à l'adresse : 192.168.99.100:3000
 * Enjoy :+1: 
 
+3. Installation GEM
+
+Si vous voulez installer de nouvelles gem dans le fichier Gemfile, assurez-vous d'utiliser la commande : bundle install. Autrement vous aurez des erreurs lors du lancement de votre serveur.
